@@ -1,0 +1,6 @@
+{
+  "title": "The Moonlight Adventure",
+  "coverFront": "cover_front.jpg",
+  "coverBack": "cover_back.jpg",
+  "pages": ["page_01.jpg","page_02.jpg","page_03.jpg","page_04.jpg","page_05.jpg","page_06.jpg","page_07.jpg","page_08.jpg","page_09.jpg","page_10.jpg","page_11.jpg","page_12.jpg"]
+}
